@@ -21,7 +21,7 @@ The application allows users to add games to their own libraries and keep everyt
 
 - Tabing, Rainier (Rainier212)
 - Faiq, Mohammed Mehdi (Emsz00)
-- Moldovicean, Marcus-Cristian 
+- Moldovicean, Marcus-Cristian (MarcG1t)
 
 
 ## License
