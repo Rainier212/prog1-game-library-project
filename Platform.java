@@ -7,5 +7,5 @@
  */
 public enum Platform
 {
-    MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY
+    CONSOLE, PC, MOBILE
 }
