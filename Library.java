@@ -8,10 +8,10 @@ import java.util.HashSet;
 public class Library
 {
     // instance variables - replace the example below with your own
-    private int x;
     private Game game;
     private HashSet<Game> games;
     private Genre genre;
+    
     /**
      * Constructor for objects of class Library
      */
@@ -37,10 +37,20 @@ public class Library
             System.out.println(game);
         }
     }
+    
     public void listByGenre(Genre genre)
     {
         for(Game game : games){
             if(game.getGenre() == genre){
+                System.out.println(game);
+            }
+        }
+    }
+    
+    public void listByPlatform(Platform platform)
+    {
+        for(Game game : games){
+            if(game.getPlatform() == platform){
                 System.out.println(game);
             }
         }
