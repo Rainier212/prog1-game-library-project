@@ -41,6 +41,9 @@ public class Game
         
         
     }
-    
+    public Genre getGenre()
+    {
+        return this.genre;
+    }
     
 }
