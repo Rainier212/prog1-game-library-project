@@ -1,4 +1,4 @@
-
+import java.util.ArrayList;
 /**
  * Write a description of class Game here.
  *
@@ -14,6 +14,7 @@ public class Game
     private String name;
     private String description;
     private String releaseDate;
+    private ArrayList<Double> rating;
     
     public Game(String name, String description, String releaseDate, Platform platform, Genre genre, AgeRating ageRating){
         this.name = name;
@@ -22,5 +23,6 @@ public class Game
         this.platform = platform;
         this. genre = genre;
         this.ageRating = ageRating;
+        this.rating = new ArrayList<>();
     }
 }

@@ -1,4 +1,4 @@
-
+import java.util.HashSet;
 /**
  * Write a description of class Library here.
  *
@@ -9,15 +9,15 @@ public class Library
 {
     // instance variables - replace the example below with your own
     private int x;
-    Game game;
+    private Game game;
+    private HashSet<Game> games;
 
     /**
      * Constructor for objects of class Library
      */
     public Library()
     {
-        // initialise instance variables
-        x = 0;
+        this.games = new HashSet<>();
     }
 
     /**
