@@ -1,4 +1,4 @@
-
+import java.util.ArrayList;
 /**
  * Write a description of class Game here.
  *
@@ -8,29 +8,21 @@
 public class Game
 {
     // instance variables - replace the example below with your own
-    private int x;
-    Platform platform;
-    Genre genre;
-    AgeRating ageRating;
-
-    /**
-     * Constructor for objects of class Game
-     */
-    public Game()
-    {
-        // initialise instance variables
-        x = 0;
-    }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
+    private Platform platform;
+    private Genre genre;
+    private AgeRating ageRating;
+    private String name;
+    private String description;
+    private String releaseDate;
+    private ArrayList<Double> rating;
+    
+    public Game(String name, String description, String releaseDate, Platform platform, Genre genre, AgeRating ageRating){
+        this.name = name;
+        this.description = description;
+        this.releaseDate = releaseDate;
+        this.platform = platform;
+        this. genre = genre;
+        this.ageRating = ageRating;
+        this.rating = new ArrayList<>();
     }
 }

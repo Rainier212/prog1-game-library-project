@@ -8,26 +8,14 @@
 public class SinglePlayer extends Game
 {
     // instance variables - replace the example below with your own
-    private int x;
+    private String difficulty;
 
     /**
      * Constructor for objects of class SinglePlayer
      */
-    public SinglePlayer()
+    public SinglePlayer(String name, String description, String releaseDate, Platform platform, Genre genre, AgeRating ageRating, String difficulty)
     {
-        // initialise instance variables
-        x = 0;
-    }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
+        super(name, description, releaseDate, platform, genre, ageRating);
+        this.difficulty = difficulty;
     }
 }

@@ -8,26 +8,14 @@
 public class Online extends Game
 {
     // instance variables - replace the example below with your own
-    private int x;
+    private String region;
 
     /**
      * Constructor for objects of class Online
      */
-    public Online()
+    public Online(String name, String description, String releaseDate, Platform platform, Genre genre, AgeRating ageRating, String region)
     {
-        // initialise instance variables
-        x = 0;
-    }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
+        super(name, description, releaseDate, platform, genre, ageRating);
+        this.region = region;
     }
 }
