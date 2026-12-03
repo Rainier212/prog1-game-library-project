@@ -9,6 +9,9 @@ public class Game
 {
     // instance variables - replace the example below with your own
     private int x;
+    Platform platform;
+    Genre genre;
+    AgeRating ageRating;
 
     /**
      * Constructor for objects of class Game

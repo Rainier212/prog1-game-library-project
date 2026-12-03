@@ -9,6 +9,7 @@ public class Library
 {
     // instance variables - replace the example below with your own
     private int x;
+    Game game;
 
     /**
      * Constructor for objects of class Library
