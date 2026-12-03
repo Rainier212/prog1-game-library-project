@@ -31,4 +31,10 @@ public class Library
         // put your code here
         games.add(game);
     }
+    
+    public void listAllGames(){
+        for(Game game : games){
+            System.out.println(game);
+        }
+    }
 }

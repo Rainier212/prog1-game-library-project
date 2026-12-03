@@ -25,4 +25,9 @@ public class Game
         this.ageRating = ageRating;
         this.rating = new ArrayList<>();
     }
+    
+    @Override
+    public String toString(){
+        return name;
+    }
 }
