@@ -30,4 +30,17 @@ public class Game
     public String toString(){
         return name;
     }
+    public void rateGame(double stars){
+        if( stars < 0 || stars >5){
+            System.out.println("invalid rating");
+            
+        } else {
+            rating.add(stars);
+        }
+        
+        
+        
+    }
+    
+    
 }
