@@ -48,6 +48,14 @@ public class GameTest
         assertEquals(4.5, game1.getRatingAverage(), 0.1);
     }
 
+
+    @Test
+    public void getGenre()
+    {
+        Game game1 = new Game("hi", "hi", "hi", Platform.PC, Genre.HORROR, AgeRating.TEEN);
+        assertEquals(Genre.HORROR, game1.getGenre());
+    }
 }
+
 
 
