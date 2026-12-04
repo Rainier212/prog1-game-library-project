@@ -15,6 +15,7 @@ public class Game
     private String description;
     private String releaseDate;
     private ArrayList<Double> rating;
+    private double stars;
     
     public Game(String name, String description, String releaseDate, Platform platform, Genre genre, AgeRating ageRating){
         this.name = name;
@@ -29,6 +30,16 @@ public class Game
     @Override
     public String toString(){
         return name;
+    }
+    
+    public void printDescription(){
+        System.out.println("--- " + name + " ---");
+        System.out.println(description);
+        System.out.println("Released in " + releaseDate);
+        System.out.println("Platform: " + platform);
+        System.out.println("Genre: " + genre);
+        System.out.println("Age Rating: " + ageRating);
+        System.out.println("Stars : " + stars + "/5");
     }
     
     public void rateGame(double stars){
