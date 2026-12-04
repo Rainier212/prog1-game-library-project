@@ -1,4 +1,6 @@
 import java.util.HashSet;
+import java.util.ArrayList;
+
 /**
  * Write a description of class Library here.
  *
@@ -9,8 +11,10 @@ public class Library
 {
     // instance variables - replace the example below with your own
     private Game game;
-    private HashSet<Game> games;
     private Genre genre;
+    private HashSet<Game> games;
+    private int numberOfGames;
+    private int numberOfGenres;
     
     /**
      * Constructor for objects of class Library
@@ -18,6 +22,8 @@ public class Library
     public Library()
     {
         this.games = new HashSet<>();
+        numberOfGames = 0;
+        numberOfGenres = 0;
     }
 
     /**
@@ -30,6 +36,28 @@ public class Library
     {
         // put your code here
         games.add(game);
+        numberOfGames++;
+    }
+    
+    public void listTopRated()
+    {
+        if(games.isEmpty()){
+            System.out.println("No games are in your library...");
+            return;
+        }
+        
+        ArrayList<Game> topRated = new ArrayList<>(games);
+        
+        while(!topRated.isEmpty()){
+            Game highest = topRated.get(0);
+            for(Game game : topRated){
+                if(game.getRatingAverage() > highest.getRatingAverage()){
+                    highest = game;
+                }
+            }
+            System.out.println(highest);
+            topRated.remove(highest);
+        }
     }
     
     public void listAllGames(){

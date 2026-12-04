@@ -34,10 +34,20 @@ public class Game
     public void rateGame(double stars){
         if( stars < 0 || stars > 5){
             System.out.println("invalid rating");
-            
         } else {
             rating.add(stars);
         }
+    }
+    
+    public double getRatingAverage(){
+        if(rating.isEmpty()){
+            return 0.0;
+        } 
+        double sum = 0.0;
+        for(Double star : rating){
+            sum += star;
+        }
+        return sum / rating.size();
     }
     
     public Genre getGenre()
