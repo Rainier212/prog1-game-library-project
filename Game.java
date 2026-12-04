@@ -16,6 +16,8 @@ public class Game
     private String releaseDate;
     private ArrayList<Double> rating;
     private double stars;
+    private int playtime;
+    private boolean playing;
     
     public Game(String name, String description, String releaseDate, Platform platform, Genre genre, AgeRating ageRating){
         this.name = name;
@@ -25,8 +27,9 @@ public class Game
         this. genre = genre;
         this.ageRating = ageRating;
         this.rating = new ArrayList<>();
+        playing = false;
     }
-    
+        
     @Override
     public String toString(){
         return name;
@@ -59,6 +62,24 @@ public class Game
             sum += star;
         }
         return sum / rating.size();
+    }
+    
+    public void startGame(){
+        playing = true;
+        playtime = 0;
+        System.out.println(name + "is now running");
+        while(playing){
+            playtime++;
+        }
+    }
+    
+    public void endGame(){
+        playing = false;
+        printGameLog();
+    }
+    
+    public void printGameLog(){
+        System.out.println("You played" + playtime + " minutes this session");
     }
     
     public Genre getGenre()
