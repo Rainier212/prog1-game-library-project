@@ -55,7 +55,15 @@ public class GameTest
         Game game1 = new Game("hi", "hi", "hi", Platform.PC, Genre.HORROR, AgeRating.TEEN);
         assertEquals(Genre.HORROR, game1.getGenre());
     }
+
+    @Test
+    public void getPlatform()
+    {
+        Game game1 = new Game("hi", "hi", "hi", Platform.PC, Genre.HORROR, AgeRating.TEEN);
+        assertEquals(Platform.PC, game1.getPlatform());
+    }
 }
+
 
 
 
