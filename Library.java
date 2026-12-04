@@ -83,4 +83,12 @@ public class Library
             }
         }
     }
+    public void listByAgeRating(AgeRating ageRating)
+    {
+        for(Game game : games){
+            if(game.getAgeRating() == ageRating){
+                System.out.println(game);
+            }
+        }
+    }
 }

@@ -52,11 +52,15 @@ public class Game
     
     public Genre getGenre()
     {
-        return this.genre;
+        return genre;
     }
     
     public Platform getPlatform()
     {
-        return this.platform;
+        return platform;
+    }
+    public AgeRating getAgeRating()
+    {
+        return ageRating;
     }
 }
