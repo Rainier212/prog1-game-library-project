@@ -11,7 +11,6 @@ public class Library
 {
     // instance variables 
     private Game game;
-    private Genre genre;
     private HashSet<Game> games;
         
     /**
