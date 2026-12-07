@@ -37,4 +37,12 @@ public class MultiPlayer extends Game
     public static int getCount() {
         return count;
     }
+    
+    /**
+     * Prints the total playtime recorded during the game session in minutes.
+     */
+    @Override
+    protected void printGameLog() {
+        System.out.println("You played with " + minimumPlayers + " other players for " + playtime + " minutes this session.");
+    }
 }

@@ -37,4 +37,12 @@ public class Online extends Game
     public static int getCount() {
         return count;
     }
+    
+    /**
+     * Prints the total playtime recorded during the game session in minutes.
+     */
+    @Override
+    protected void printGameLog() {
+        System.out.println("This match was played in " + region + " servers and lasted " + playtime + " minutes.");
+    }
 }

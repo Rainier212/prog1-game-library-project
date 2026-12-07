@@ -37,4 +37,12 @@ public class SinglePlayer extends Game
     public static int getCount() {
         return count;
     }
+    
+    /**
+     * Prints the total playtime recorded during the game session in minutes.
+     */
+    @Override
+    protected void printGameLog() {
+        System.out.println("You managed to survive " + difficulty + " mode for " + playtime + " minutes this session.");
+    }
 }
