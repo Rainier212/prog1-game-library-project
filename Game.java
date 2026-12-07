@@ -1,13 +1,13 @@
 import java.util.ArrayList;
 /**
- * Write a description of class Game here.
+ * Game with specified information including its name, description, release date, platform,
+ * genre, age rating, and ratings.
  *
  * @author (your name)
  * @version (a version number or a date)
  */
 public class Game
 {
-    // instance variables - replace the example below with your own
     private Platform platform;
     private Genre genre;
     private AgeRating ageRating;
@@ -19,23 +19,42 @@ public class Game
     private int playtime;
     private boolean playing;
     
-    public Game(String name, String description, String releaseDate, Platform platform, Genre genre, AgeRating ageRating){
+    /**
+     * Constructor for objects of class Game.
+     * 
+     * @param name the name of the game
+     * @param description a short description of the game
+     * @param releaseDate the date of relase of the game
+     * @param platform the platform on which the game is played
+     * @param genre the genre of the game
+     * @param ageRating the age rating of the game
+     */
+    public Game(String name, String description, String releaseDate, Platform platform, Genre genre, AgeRating ageRating) {
         this.name = name;
         this.description = description;
         this.releaseDate = releaseDate;
         this.platform = platform;
-        this. genre = genre;
+        this.genre = genre;
         this.ageRating = ageRating;
         this.rating = new ArrayList<>();
         playing = false;
     }
-        
+    
+    /**
+     * Returns the name of the game as a string.
+     * 
+     * @return the name of the game
+     */
     @Override
-    public String toString(){
+    public String toString() {
         return name;
     }
     
-    public void printDescription(){
+    /**
+     * Prints the game's description which includes the game name, description, release date,
+     * platform, genre, age rating, and star rating.
+     */
+    public void printDescription() {
         System.out.println("--- " + name + " ---");
         System.out.println(description);
         System.out.println("Released in " + releaseDate);
@@ -45,54 +64,88 @@ public class Game
         System.out.println("Stars : " + stars + "/5");
     }
     
-    public void rateGame(double stars){
-        if( stars < 0 || stars > 5){
+    /**
+     * Adds a rating to the game only if the inputed rating is between 0 and 5.
+     * An "invalid rating" message will be printed if the rating does not respect the condition.
+     * 
+     * @param stars the rating given to the game
+     */
+    public void rateGame(double stars) {
+        if( stars < 0 || stars > 5) {
             System.out.println("invalid rating");
         } else {
             rating.add(stars);
         }
     }
     
-    public double getRatingAverage(){
-        if(rating.isEmpty()){
+    /**
+     * Calculates and returns the average rating of the game. 
+     * If the game does not have any ratings, it will return 0.0.
+     * 
+     * @return the average rating of the game
+     */
+    public double getRatingAverage() {
+        if(rating.isEmpty()) {
             return 0.0;
         } 
         double sum = 0.0;
-        for(Double star : rating){
+        for(Double star : rating) {
             sum += star;
         }
         return sum / rating.size();
     }
     
-    public void startGame(){
+    /**
+     * Starts the game session.
+     */
+    public void startGame() {
         playing = true;
         playtime = 0;
         System.out.println(name + "is now running");
-        while(playing){
+        while(playing) {
             playtime++;
         }
     }
     
-    public void endGame(){
+    /**
+     * Ends the game session.
+     */
+    public void endGame() {
         playing = false;
         printGameLog();
     }
     
-    public void printGameLog(){
+    /**
+     * Prints the total playtime recorded during the game session in minutes.
+     */
+    public void printGameLog() {
         System.out.println("You played" + playtime + " minutes this session");
     }
     
-    public Genre getGenre()
-    {
+    /**
+     * Returns the genre of the game.
+     * 
+     * @return the genre of the game
+     */
+    public Genre getGenre() {
         return genre;
     }
     
-    public Platform getPlatform()
-    {
+    /**
+     * Returns the platform of the game.
+     * 
+     * @return the platform of the game
+     */
+    public Platform getPlatform() {
         return platform;
     }
-    public AgeRating getAgeRating()
-    {
+    
+    /**
+     * Returns the ageRating of the game.
+     * 
+     * @return the ageRating of the game
+     */
+    public AgeRating getAgeRating() {
         return ageRating;
     }
 }

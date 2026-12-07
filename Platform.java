@@ -1,11 +1,13 @@
 
 /**
- * Enumeration class Platform - write a description of the enum class here
+ * Enumeration class Platform - Different platforms on which games can be played.
  *
  * @author (your name here)
  * @version (version number or date here)
  */
 public enum Platform
 {
-    CONSOLE, PC, MOBILE
+    CONSOLE, 
+    PC, 
+    MOBILE
 }
