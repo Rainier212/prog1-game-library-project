@@ -16,6 +16,7 @@ public class Game
     private String releaseDate;
     private ArrayList<Double> rating;
     private double stars;
+    private int gameStart;
     private int playtime;
     private boolean playing;
     
@@ -96,22 +97,66 @@ public class Game
     }
     
     /**
-     * Starts the game session.
+     * Checks whether the time inputed is valid.
+     * 
+     * @param hours the hour to check (0-23)
+     * @param minutes the minute to check (0-59)
+     * 
+     * @return true if valid, else return false
      */
-    public void startGame() {
-        playing = true;
-        playtime = 0;
-        System.out.println(name + "is now running");
-        while(playing) {
-            playtime++;
+    private boolean isValidTime(int hours, int minutes) {
+        if(hours < 24 && hours >= 0 && minutes <= 59 && minutes >= 0) {
+            return true;
+        } else {
+            return false;
         }
     }
     
     /**
-     * Ends the game session.
+     * Starts the game session.
+     * 
+     * @param hours the hour the session started (0-23)
+     * @param minutes the minute the session started (0-59)
      */
-    public void endGame() {
+    public void startGame(int hours, int minutes) { //24 hour clock
+        if(playing) {
+            System.out.println("You cannot start a game that is already running!");
+            return;
+        }
+        if(!isValidTime(hours, minutes)) {
+            System.out.print("Inputed time is invalid. Please put a valid time!");
+            return;
+        }
+        
+        playing = true;
+        gameStart = (hours * 60) + minutes;
+        playtime = 0;
+        System.out.println(name + "is now running...");
+    }
+    
+    /**
+     * Ends the game session.
+     * 
+     * @param hours the hour the session ended (0-23)
+     * @param minutes the minute the session ended (0-59)
+     */
+    public void endGame(int hours, int minutes) { //24 hour clock
+        if(!playing) {
+            System.out.println("You cannot end a game that is not running!");
+            return;
+        }
+        if(!isValidTime(hours, minutes)) {
+            System.out.print("Inputed time is invalid. Please put a valid time!");
+            return;
+        }
+        
         playing = false;
+        int endingTime = (hours * 60) + minutes;
+        playtime = endingTime - gameStart; 
+        
+        if(playtime < 0) { 
+            playtime += (24 * 60);
+        }
         printGameLog();
     }
     
