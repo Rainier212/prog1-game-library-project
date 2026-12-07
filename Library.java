@@ -9,7 +9,7 @@ import java.util.ArrayList;
  */
 public class Library
 {
-    // instance variables - replace the example below with your own
+    // instance variables 
     private Game game;
     private Genre genre;
     private HashSet<Game> games;

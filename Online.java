@@ -7,7 +7,7 @@
  */
 public class Online extends Game
 {
-    // instance variables - replace the example below with your own
+    // instance variables 
     private String region;
     private static int count = 0;
 

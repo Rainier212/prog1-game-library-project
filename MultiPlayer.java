@@ -7,7 +7,7 @@
  */
 public class MultiPlayer extends Game
 {
-    // instance variables - replace the example below with your own
+    // instance variables 
     private int minimumPlayers;
     private static int count = 0;
 

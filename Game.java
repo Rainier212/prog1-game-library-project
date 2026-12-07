@@ -8,6 +8,7 @@ import java.util.ArrayList;
  */
 public class Game
 {
+    // instance variables 
     private Platform platform;
     private Genre genre;
     private AgeRating ageRating;

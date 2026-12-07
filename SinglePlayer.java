@@ -7,7 +7,7 @@
  */
 public class SinglePlayer extends Game
 {
-    // instance variables - replace the example below with your own
+    // instance variables 
     private String difficulty;
     private static int count = 0;
 
