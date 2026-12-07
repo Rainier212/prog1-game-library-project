@@ -9,6 +9,7 @@ public class MultiPlayer extends Game
 {
     // instance variables - replace the example below with your own
     private int minimumPlayers;
+    private static int count = 0;
 
     /**
      * Constructor for objects of class MultiPlayer
@@ -17,6 +18,10 @@ public class MultiPlayer extends Game
     {
         super(name, description, releaseDate, platform, genre, ageRating);
         this.minimumPlayers = minimumPlayers;
+        count++;
     }
-
+    
+    public static int getCount(){
+        return count;
+    }
 }

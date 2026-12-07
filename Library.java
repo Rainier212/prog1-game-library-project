@@ -13,17 +13,17 @@ public class Library
     private Game game;
     private Genre genre;
     private HashSet<Game> games;
-    private int numberOfGames;
     private int numberOfGenres;
-    
+    private int numberOfPlatforms;
+        
     /**
      * Constructor for objects of class Library
      */
     public Library()
     {
         this.games = new HashSet<>();
-        numberOfGames = 0;
         numberOfGenres = 0;
+        numberOfPlatforms = 0;
     }
 
     /**
@@ -36,7 +36,40 @@ public class Library
     {
         // put your code here
         games.add(game);
-        numberOfGames++;
+    }
+    
+    public void printLibraryDetails(){
+        System.out.println("--- Game Library ---");
+        System.out.println("Total Games (" + games.size() + ")");
+        System.out.println("SinglePlayer: " + SinglePlayer.getCount());
+        System.out.println("MultiPlayer: " + MultiPlayer.getCount());
+        System.out.println("Online: " + Online.getCount());
+        
+        System.out.println("Game Genres:");
+        for(Genre genre : Genre.values()){
+            int count = 0;
+            for(Game game : games){
+                if(game.getGenre() == genre){
+                    count++;
+                }
+            }
+            if(count > 0){
+                System.out.println("- " + genre + " (" + count + ")");
+            }
+        }
+        
+        System.out.println("Game Genres:");
+        for(Platform platform : Platform.values()){
+            int count = 0;
+            for(Game game : games){
+                if(game.getPlatform() == platform){
+                    count++;
+                }
+            }
+            if(count > 0){
+                System.out.println("- " + platform + " (" + count + ")");
+            }
+        }
     }
     
     public void listTopRated()
@@ -83,6 +116,7 @@ public class Library
             }
         }
     }
+    
     public void listByAgeRating(AgeRating ageRating)
     {
         for(Game game : games){

@@ -9,6 +9,7 @@ public class SinglePlayer extends Game
 {
     // instance variables - replace the example below with your own
     private String difficulty;
+    private static int count = 0;
 
     /**
      * Constructor for objects of class SinglePlayer
@@ -17,5 +18,10 @@ public class SinglePlayer extends Game
     {
         super(name, description, releaseDate, platform, genre, ageRating);
         this.difficulty = difficulty;
+        count++;
+    }
+    
+    public static int getCount(){
+        return count;
     }
 }
