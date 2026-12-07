@@ -70,7 +70,7 @@ public class Library
             }
         }
         
-        System.out.println("Game Genres:");
+        System.out.println("Game Platforms:");
         for(Platform platform : Platform.values()) {
             int count = 0;
             for(Game game : games) {
