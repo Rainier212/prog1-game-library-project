@@ -170,6 +170,15 @@ public class Game
     }
     
     /**
+     * Returns the type of the game.
+     * 
+     * @return the game type as a String
+     */
+    public String getGameType() {
+        return "Game";
+    }
+    
+    /**
      * Returns the genre of the game.
      * 
      * @return the genre of the game

@@ -12,6 +12,9 @@ public class Library
     // instance variables 
     private Game game;
     private HashSet<Game> games;
+    private int singleCount;
+    private int multiCount;
+    private int onlineCount;
         
     /**
      * Constructor for objects of class Library and initializes an empty HashSet collection
@@ -19,6 +22,9 @@ public class Library
      */
     public Library() {
         games = new HashSet<>();
+        singleCount = 0;
+        multiCount = 0;
+        onlineCount = 0;
     }
 
     /**
@@ -27,7 +33,16 @@ public class Library
      * @param  game of type game to be added to the library
      */
     public void addGame(Game game) {
-        games.add(game);
+        if(games.add(game)) { // checks whether game was added
+            String gameType = game.getGameType();
+            if(gameType.equals("SinglePlayer")) {
+                singleCount++;
+            } else if(gameType.equals("Online")) {
+                onlineCount++;
+            } else if(gameType.equals("MultiPlayer")) {
+                multiCount++;
+            }
+        }
     }
     
     /**
@@ -38,9 +53,9 @@ public class Library
     public void printLibraryDetails() {
         System.out.println("--- Game Library ---");
         System.out.println("Total Games (" + games.size() + ")");
-        System.out.println("SinglePlayer: " + SinglePlayer.getCount());
-        System.out.println("MultiPlayer: " + MultiPlayer.getCount());
-        System.out.println("Online: " + Online.getCount());
+        System.out.println("SinglePlayer: " + singleCount);
+        System.out.println("MultiPlayer: " + multiCount++);
+        System.out.println("Online: " + onlineCount);
         
         System.out.println("Game Genres:");
         for(Genre genre : Genre.values()) {

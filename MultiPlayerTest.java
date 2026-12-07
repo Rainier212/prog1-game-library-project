@@ -41,10 +41,9 @@ public class MultiPlayerTest
     }
 
     @Test
-    public void multiPlayerCount()
+    public void gameTypeCheck()
     {
-        MultiPlayer multiPla1 = new MultiPlayer("Minecraft", "All i see are cubes!!!", "December 2084", Platform.PC, Genre.HORROR, AgeRating.EVERYONE, 6);
-        MultiPlayer multiPla2 = new MultiPlayer("Fortnite", "Last one standing wins...", "November 2019", Platform.PC, Genre.RPG, AgeRating.TEEN, 100);
-        assertEquals(2, MultiPlayer.getCount());
+        MultiPlayer multiPla1 = new MultiPlayer("Roblox", "Wow, this gameis cool!", "September 2012", Platform.PC, Genre.HORROR, AgeRating.TEEN, 6);
+        assertEquals("MultiPlayer", multiPla1.getGameType());
     }
 }

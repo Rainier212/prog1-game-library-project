@@ -9,7 +9,6 @@ public class Online extends Game
 {
     // instance variables 
     private String region;
-    private static int count = 0;
 
     /**
      * Constructor for objects of class Online.
@@ -26,16 +25,16 @@ public class Online extends Game
     public Online(String name, String description, String releaseDate, Platform platform, Genre genre, AgeRating ageRating, String region) {
         super(name, description, releaseDate, platform, genre, ageRating);
         this.region = region;
-        count++;
     }
     
     /**
-     * Gets the total number of Online games created.
+     * Returns the type of the game.
      * 
-     * @return the total number of Online games
+     * @return the game type as a String
      */
-    public static int getCount() {
-        return count;
+    @Override
+    public String getGameType() {
+        return "Online";
     }
     
     /**

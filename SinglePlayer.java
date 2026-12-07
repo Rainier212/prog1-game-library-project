@@ -9,7 +9,6 @@ public class SinglePlayer extends Game
 {
     // instance variables 
     private String difficulty;
-    private static int count = 0;
 
     /**
      * Constructor for objects of class SinglePlayer.
@@ -26,16 +25,16 @@ public class SinglePlayer extends Game
     public SinglePlayer(String name, String description, String releaseDate, Platform platform, Genre genre, AgeRating ageRating, String difficulty) {
         super(name, description, releaseDate, platform, genre, ageRating);
         this.difficulty = difficulty;
-        count++;
     }
     
     /**
-     * Gets the total number of SinglePlayer games created.
+     * Returns the type of the game.
      * 
-     * @return the total number of SinglePlayer games
+     * @return the game type as a String
      */
-    public static int getCount() {
-        return count;
+    @Override
+    public String getGameType() {
+        return "SinglePlayer";
     }
     
     /**
