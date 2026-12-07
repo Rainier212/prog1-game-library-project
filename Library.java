@@ -10,7 +10,6 @@ import java.util.ArrayList;
 public class Library
 {
     // instance variables 
-    private Game game;
     private HashSet<Game> games;
     private int singleCount;
     private int multiCount;
