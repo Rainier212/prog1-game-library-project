@@ -62,6 +62,7 @@ public class Game
         System.out.println("Platform: " + platform);
         System.out.println("Genre: " + genre);
         System.out.println("Age Rating: " + ageRating);
+        double stars = getRatingAverage();
         System.out.println("Stars : " + stars + "/5");
     }
     
