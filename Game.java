@@ -131,7 +131,7 @@ public class Game
         playing = true;
         gameStart = (hours * 60) + minutes;
         playtime = 0;
-        System.out.println(name + "is now running...");
+        System.out.println(name + " is now running...");
     }
     
     /**
@@ -163,8 +163,8 @@ public class Game
     /**
      * Prints the total playtime recorded during the game session in minutes.
      */
-    public void printGameLog() {
-        System.out.println("You played" + playtime + " minutes this session");
+    private void printGameLog() {
+        System.out.println("You played " + playtime + " minutes this session");
     }
     
     /**
