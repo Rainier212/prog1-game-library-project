@@ -16,7 +16,6 @@ public class Game
     private String description;
     private String releaseDate;
     private ArrayList<Double> rating;
-    private double stars;
     private int gameStart;
     private int playtime;
     private boolean playing;
