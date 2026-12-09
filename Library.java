@@ -53,7 +53,7 @@ public class Library
         System.out.println("--- Game Library ---");
         System.out.println("Total Games (" + games.size() + ")");
         System.out.println("SinglePlayer: " + singleCount);
-        System.out.println("MultiPlayer: " + multiCount++);
+        System.out.println("MultiPlayer: " + multiCount);
         System.out.println("Online: " + onlineCount);
         
         System.out.println("Game Genres:");
