@@ -30,12 +30,14 @@ public class Menu
                 case 2:
                     lib.listAllGames();
                     break;
+                case 4:
+                    lib.listTopRated();
+                    break;
                 case 0:
                     System.out.println("Exiting the menu!");
                     running = false;
                     break;
             }
-            
         }
         scanner.close();
     }
@@ -78,4 +80,6 @@ public class Menu
         System.out.println("9. Add your own game");
         System.out.println("0. EXIT");
     }
+    
+    
 }
