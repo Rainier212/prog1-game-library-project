@@ -33,6 +33,9 @@ public class Menu
                 case 4:
                     lib.listTopRated();
                     break;
+                case 9:
+                    addNewGame(lib);
+                    break;
                 case 0:
                     System.out.println("Exiting the menu!");
                     running = false;
@@ -81,5 +84,60 @@ public class Menu
         System.out.println("0. EXIT");
     }
     
-    
+    private static void addNewGame(Library lib) {
+        System.out.println("1. SinglePlayer");
+        System.out.println("2. MultiPlayer");
+        System.out.println("3. Online");
+        System.out.println(" ");
+        
+        int type;
+        while(true) {
+            System.out.print("Type of game: ");
+            type = scanner.nextInt();
+            
+            if(type >= 1 && type <= 3) {
+                break;
+            }
+            System.out.println("Please enter a valid number!");
+        }
+        
+        scanner.nextLine();
+        System.out.print("Name: ");
+        String name = scanner.nextLine();
+        System.out.print("Description: ");
+        String description = scanner.nextLine();
+        System.out.print("Release date: ");
+        String releaseDate = scanner.nextLine();
+        System.out.print("Genre: ");
+        Genre genre = Genre.valueOf(scanner.nextLine().trim().toUpperCase());
+        System.out.print("Platform: ");
+        Platform platform = Platform.valueOf(scanner.nextLine().trim().toUpperCase());
+        System.out.print("Age rating: ");
+        AgeRating ageRating = AgeRating.valueOf(scanner.nextLine().trim().toUpperCase());
+        
+        Game game;
+        if(type == 1) {
+            System.out.print("Difficulty: ");
+            String difficulty = scanner.nextLine();
+            game = new SinglePlayer(name, description, releaseDate, platform, genre, ageRating, difficulty);
+        } else if( type == 2) {
+            int minimumPlayers;
+            while(true) {
+                System.out.print("Minimum players: ");
+                minimumPlayers = scanner.nextInt();
+                
+                if(minimumPlayers >= 2) {
+                    break;
+                }
+                System.out.println("Please enter a valid number (min 2)!");
+            }
+            game = new MultiPlayer(name, description, releaseDate, platform, genre, ageRating, minimumPlayers);
+        } else {
+            System.out.print("Region: ");
+            String region = scanner.nextLine();
+            game = new SinglePlayer(name, description, releaseDate, platform, genre, ageRating, region);
+        }
+        lib.addGame(game);
+        System.out.print("Your game (" + name + ") was added");
+    }
 }
