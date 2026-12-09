@@ -172,6 +172,15 @@ public class Game
     }
     
     /**
+     * Returns the name of the game.
+     * 
+     * @return the game name as a String
+     */
+    public String getName() {
+        return name;
+    }
+    
+    /**
      * Returns the type of the game.
      * 
      * @return the game type as a String

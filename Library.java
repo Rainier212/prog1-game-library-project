@@ -45,6 +45,21 @@ public class Library
     }
     
     /**
+     * Checks the Library for a game with the specified name.
+     * 
+     * @param name the name of the game to find
+     * @return the searched game if found, else null if it does not exist
+     */
+    public Game findGame(String name) {
+        for(Game game : games) {
+            if(game.getName().equalsIgnoreCase(name)) {
+                return game;
+            }
+        }
+        return null;
+    }
+    
+    /**
      * Prints the library details which includes the total number of games inside the library,
      * the number of games in each subclass of Game, and the number of games by
      * genre and platform of said game.
