@@ -7,7 +7,7 @@
  */
 public enum Genre
 {
-        RPG, 
+    RPG, 
     HORROR, 
     STORY, 
     ACTION;

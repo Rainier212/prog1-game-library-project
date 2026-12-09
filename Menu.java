@@ -92,10 +92,10 @@ public class Menu
      */
     private static void sampleData(Library lib) {
         Game game1 = new SinglePlayer("Minecraft", "A blocky world!", "May 17, 2009", Platform.PC, Genre.ACTION, AgeRating.EVERYONE, "Hardcore");
-        Game game2 = new Online("Fortnite", "A batte royale game!", "placeholder", Platform.CONSOLE, Genre.RPG, AgeRating.TEEN, "NAeast");
-        Game game3 = new MultiPlayer("Roblox", "placeholder", "placeholder", Platform.MOBILE, Genre.HORROR, AgeRating.TEEN, 5);
-        Game game4 = new SinglePlayer("GTA VI", "A blocky world!", "May 17, 2009", Platform.CONSOLE, Genre.STORY, AgeRating.MATURE, "Story");
-        Game game5 = new SinglePlayer("Minecraft", "A blocky world!", "May 17, 2009", Platform.PC, Genre.ACTION, AgeRating.EVERYONE, "Hardcore");
+        Game game2 = new Online("Fortnite", "A batte royale game!", "July 25, 2017", Platform.CONSOLE, Genre.RPG, AgeRating.TEEN, "NAeast");
+        Game game3 = new MultiPlayer("Roblox", "This game is cool!", "September 1, 2006", Platform.MOBILE, Genre.HORROR, AgeRating.TEEN, 5);
+        Game game4 = new SinglePlayer("GTA VI", "An open-world game!", "November 19, 2026", Platform.CONSOLE, Genre.STORY, AgeRating.MATURE, "Story");
+        Game game5 = new SinglePlayer("Terraria", "A 2D sandbox world!", "May 16, 2011", Platform.PC, Genre.ACTION, AgeRating.EVERYONE, "Expert");
         
         lib.addGame(game1);
         lib.addGame(game2);
@@ -326,7 +326,7 @@ public class Menu
         } else {
             System.out.print("Region: ");
             String region = scanner.nextLine();
-            game = new SinglePlayer(name, description, releaseDate, platform, genre, ageRating, region);
+            game = new Online(name, description, releaseDate, platform, genre, ageRating, region);
         }
         lib.addGame(game);
         System.out.print("Your game (" + name + ") was added");
