@@ -118,7 +118,7 @@ public class Library
                     highest = game;
                 }
             }
-            System.out.println(highest);
+            System.out.println(highest + " (" + highest.getRatingAverage() + ")");
             topRated.remove(highest);
         }
     }
