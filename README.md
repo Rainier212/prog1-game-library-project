@@ -15,7 +15,7 @@ The application allows users to add games to their own libraries and keep everyt
 
 
 ## UML Design
-![Game Library UML class diagram](https://github.com/Rainier212/prog1-game-library-project/blob/ae40e86be38ac8a66945b33297c6b6aa5b5ddacd/GameLibrary%20UML%20Design.png)
+![Game Library UML class diagram](https://github.com/Rainier212/prog1-game-library-project/blob/0ff0ddf3fbf809ea59f88bf29629597e1776ce4d/UML%20DESIGN%20FINAL.drawio.png)
 
 ## Authors / Contributors
 
