@@ -194,6 +194,15 @@ public class Game
     }
     
     /**
+     * Changes the description of the game.
+     * 
+     * @param description the new description of the game
+     */
+    public void changeDescription(String description) {
+        this.description = description;
+    }
+    
+    /**
      * Returns the name of the game.
      * 
      * @return the game name as a String
