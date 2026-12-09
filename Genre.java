@@ -10,5 +10,14 @@ public enum Genre
     RPG, 
     HORROR, 
     STORY, 
-    ACTION
+    ACTION;
+    
+    public static boolean isValid(String input) {
+        for(Genre genre : Genre.values()) {
+            if(genre.name().equals(input.trim().toUpperCase())) {
+                return true;
+            }
+        }
+        return false;
+    }
 }

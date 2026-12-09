@@ -9,5 +9,14 @@ public enum Platform
 {
     CONSOLE, 
     PC, 
-    MOBILE
+    MOBILE;
+    
+    public static boolean isValid(String input) {
+        for(Platform platform : Platform.values()) {
+            if(platform.name().equals(input.trim().toUpperCase())) {
+                return true;
+            }
+        }
+        return false;
+    }
 }

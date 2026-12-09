@@ -9,5 +9,14 @@ public enum AgeRating
 {
     EVERYONE, 
     TEEN, 
-    MATURE
+    MATURE;
+    
+    public static boolean isValid(String input) {
+        for(AgeRating ageRating : AgeRating.values()) {
+            if(ageRating.name().equals(input.trim().toUpperCase())) {
+                return true;
+            }
+        }
+        return false;
+    }
 }

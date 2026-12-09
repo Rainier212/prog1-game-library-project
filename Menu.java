@@ -30,9 +30,12 @@ public class Menu
                 case 2:
                     lib.listAllGames();
                     break;
+                case 3:
+                    listing(lib);
+                    break;
                 case 4:
                     lib.listTopRated();
-                    break;
+                    break;  
                 case 9:
                     addNewGame(lib);
                     break;
@@ -82,6 +85,61 @@ public class Menu
         System.out.println("8. Print game session log");
         System.out.println("9. Add your own game");
         System.out.println("0. EXIT");
+    }
+    
+    private static void listing(Library lib) {
+        System.out.println("1. Genre");
+        System.out.println("2. Platform");
+        System.out.println("3. Age rating");
+        
+        int input;
+        while(true) {
+            System.out.print("List by: ");
+            input = scanner.nextInt();
+            
+            if(input >= 1 && input <= 3) {
+                break;
+            }
+            System.out.println("Please enter an available option!");
+        }
+        scanner.nextLine();
+        if(input == 1) {
+            while(true) {
+                System.out.print("Enter the genre: ");
+                String genreInput = scanner.nextLine().trim().toUpperCase();
+                if(Genre.isValid(genreInput)) {
+                    Genre genre = Genre.valueOf(genreInput);
+                    lib.listByGenre(genre);
+                    break;
+                } else {
+                    System.out.println("Invalid genre!");
+                }
+            }
+        } else if(input == 2) {
+            while(true) {
+                System.out.print("Enter the platform: ");
+                String platformInput = scanner.nextLine().trim().toUpperCase();
+                if(Platform.isValid(platformInput)) {
+                    Platform platform = Platform.valueOf(platformInput);
+                    lib.listByPlatform(platform);
+                    break;
+                } else {
+                    System.out.println("Invalid platform!");
+                }
+            }
+        } else {
+            while(true) {
+                System.out.print("Enter the game's age rating: ");
+                String ageInput = scanner.nextLine().trim().toUpperCase();
+                if(AgeRating.isValid(ageInput)) {
+                    AgeRating ageRating = AgeRating.valueOf(ageInput);
+                    lib.listByAgeRating(ageRating);
+                    break;
+                } else {
+                    System.out.println("Invalid age rating!");
+                }
+            }
+        }
     }
     
     private static void addNewGame(Library lib) {
