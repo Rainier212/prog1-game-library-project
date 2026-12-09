@@ -28,6 +28,16 @@ public class MultiPlayer extends Game
     }
     
     /**
+     * Prints the game's description which includes the game name, description, release date,
+     * platform, genre, age rating, star rating, and minimum players.
+     */
+    @Override
+    public void printDescription() {
+        super.printDescription();
+        System.out.println("Minimum players: " + minimumPlayers);
+    }
+    
+    /**
      * Returns the type of the game.
      * 
      * @return the game type as a String

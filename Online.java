@@ -37,6 +37,16 @@ public class Online extends Game
     }
     
     /**
+     * Prints the game's description which includes the game name, description, release date,
+     * platform, genre, age rating, star rating, and game region.
+     */
+    @Override
+    public void printDescription() {
+        super.printDescription();
+        System.out.println("Game region: " + region);
+    }
+    
+    /**
      * Returns the type of the game.
      * 
      * @return the game type as a String
