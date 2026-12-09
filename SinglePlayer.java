@@ -28,6 +28,15 @@ public class SinglePlayer extends Game
     }
     
     /**
+     * Changes the difficulty of the game.
+     * 
+     * @param difficulty the difficulty of the game you would like to change to
+     */
+    public void changeDifficulty(String difficulty) {
+        this.difficulty = difficulty;
+    }
+    
+    /**
      * Returns the type of the game.
      * 
      * @return the game type as a String

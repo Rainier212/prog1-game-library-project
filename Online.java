@@ -28,6 +28,15 @@ public class Online extends Game
     }
     
     /**
+     * Changes the region of the game.
+     * 
+     * @param region the region of the game you would like to change to
+     */
+    public void changeDifficulty(String region) {
+        this.region = region;
+    }
+    
+    /**
      * Returns the type of the game.
      * 
      * @return the game type as a String
