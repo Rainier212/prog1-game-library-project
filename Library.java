@@ -4,8 +4,8 @@ import java.util.ArrayList;
 /**
  * Library that add and manages a collection of games.
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author Rainier Tabing, Mohammed Mehdi Faiq and Marcus-Cristian Moldovicean
+ * @version 2026/12/09
  */
 public class Library
 {

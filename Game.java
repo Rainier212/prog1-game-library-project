@@ -3,8 +3,8 @@ import java.util.ArrayList;
  * Game with specified information including its name, description, release date, platform,
  * genre, age rating, and ratings.
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author Rainier Tabing, Mohammed Mehdi Faiq and Marcus-Cristian Moldovicean
+ * @version 2026/12/09
  */
 public class Game
 {
@@ -67,10 +67,11 @@ public class Game
     }
     
     /**
-     * Adds a rating to the game only if the inputed rating is between 0 and 5.
+     * Adds a rating to the game only if the inputed rating is between 1 and 5.
      * An "invalid rating" message will be printed if the rating does not respect the condition.
      * 
      * @param stars the rating given to the game
+     * @return true if the rating was added, false otherwise
      */
     public boolean rateGame(double stars) {
         if( stars >= 1.0 && stars <= 5.0) {
@@ -115,6 +116,11 @@ public class Game
         }
     }
     
+    /**
+     * Checks whether a game session is currently running.
+     * 
+     * @return true if the game is running, false otherwise
+     */
     public boolean isPlaying() {
         return playing;
     }
@@ -124,6 +130,7 @@ public class Game
      * 
      * @param hours the hour the session started (0-23)
      * @param minutes the minute the session started (0-59)
+     * @return true if game was started, false otherwise
      */
     public boolean startGame(int hours, int minutes) { //24 hour clock
         if(playing) {
@@ -143,10 +150,11 @@ public class Game
     }
     
     /**
-     * Ends the game session.
+     * Ends the game session, then prints the session log.
      * 
      * @param hours the hour the session ended (0-23)
      * @param minutes the minute the session ended (0-59)
+     * @return true if the session ended, false otherwise
      */
     public boolean endGame(int hours, int minutes) { //24 hour clock
         if(!playing) {

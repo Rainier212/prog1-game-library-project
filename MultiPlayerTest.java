@@ -8,8 +8,8 @@ import org.junit.jupiter.api.Test;
 /**
  * The test class MultiPlayerTest.
  *
- * @author  (your name)
- * @version (a version number or a date)
+ * @author  Tabing, Rainier
+ * @version 2026/12/09
  */
 public class MultiPlayerTest
 {

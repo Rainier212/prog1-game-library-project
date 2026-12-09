@@ -8,8 +8,8 @@ import org.junit.jupiter.api.Test;
 /**
  * The test class GameTest.
  *
- * @author  (your name)
- * @version (a version number or a date)
+ * @author  Rainier Tabing and Mohammed Mehdi Faiq
+ * @version 2026/12/09
  */
 public class GameTest
 {

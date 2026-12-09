@@ -2,8 +2,8 @@
 /**
  * Singleplayer games that inherits game information from the Game class.
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author Rainier Tabing, Mohammed Mehdi Faiq and Marcus-Cristian Moldovicean
+ * @version 2026/12/09
  */
 public class SinglePlayer extends Game
 {
