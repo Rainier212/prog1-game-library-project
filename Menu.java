@@ -35,7 +35,10 @@ public class Menu
                     break;
                 case 4:
                     lib.listTopRated();
-                    break;  
+                    break;
+                case 5: 
+                    gameDetails(lib);
+                    break;
                 case 9:
                     addNewGame(lib);
                     break;
@@ -140,6 +143,26 @@ public class Menu
                 }
             }
         }
+    }
+    
+    private static void gameDetails(Library lib) {
+        Game game = selectAGame(lib);
+        if(game != null) {
+            game.printDescription();
+        }
+    }
+    
+    private static Game selectAGame(Library lib) {
+        System.out.println("--- Your library games ---");
+        lib.listAllGames();
+        System.out.print("Enter the name of the game: ");
+        scanner.nextLine();
+        String name = scanner.nextLine();
+        Game game = lib.findGame(name);
+        if(game == null) {
+            System.out.println("Game not found.");
+        }
+        return game;
     }
     
     private static void addNewGame(Library lib) {
