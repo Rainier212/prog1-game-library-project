@@ -3,7 +3,7 @@ import java.util.Scanner;
 /**
  * Write a description of class Menu here.
  *
- * @author (your name)
+ * @author Tabing,Rainier
  * @version (a version number or a date)
  */
 public class Menu
@@ -41,6 +41,12 @@ public class Menu
                     break;
                 case 6:
                     rateAGame(lib);
+                    break;
+                case 7:
+                    playAGameSession(lib);
+                    break;
+                case 8:
+                    endAGameSession(lib);
                     break;
                 case 9:
                     addNewGame(lib);
@@ -87,8 +93,8 @@ public class Menu
         System.out.println("4. List top-rated games");
         System.out.println("5. Print game details");
         System.out.println("6. Rate a game");
-        System.out.println("7. Start a game session");
-        System.out.println("8. Print game session log");
+        System.out.println("7. Play a game session");
+        System.out.println("8. End a game session");
         System.out.println("9. Add your own game");
         System.out.println("0. EXIT");
     }
@@ -162,6 +168,47 @@ public class Menu
                 System.out.print("Enter your rating (1 to 5): ");
                 double stars = scanner.nextDouble();
                 if(game.rateGame(stars) == true) {
+                    System.out.println("Your rating was added!");
+                    break;
+                }
+            }
+        }
+    }
+    
+    private static void playAGameSession(Library lib) {
+        Game game = selectAGame(lib);
+        if(game != null) {
+            if(game.isPlaying()) {
+                System.out.println("You cannot start a game that is already running!");
+                return;
+            }
+            while(true) {
+                System.out.println();
+                System.out.print("Enter your hour start time (0 to 23): ");
+                int startHour = scanner.nextInt();
+                System.out.print("Enter your minute start time (0 to 59): ");
+                int startMinute = scanner.nextInt();
+                if(game.startGame(startHour, startMinute) == true) {
+                    break;
+                }
+            }
+        }
+    }
+    
+    private static void endAGameSession(Library lib) {
+        Game game = selectAGame(lib);
+        if(game != null) {
+            if(!game.isPlaying()) {
+                System.out.println("You cannot end a game that is not running!");
+                return;
+            }
+            while(true) {
+                System.out.println();
+                System.out.print("Enter your hour end time (0 to 23): ");
+                int endHour = scanner.nextInt();
+                System.out.print("Enter your minute end time (0 to 59): ");
+                int endMinute = scanner.nextInt();
+                if(game.endGame(endHour, endMinute) == true) {
                     break;
                 }
             }

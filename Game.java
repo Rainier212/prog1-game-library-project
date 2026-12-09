@@ -75,7 +75,6 @@ public class Game
     public boolean rateGame(double stars) {
         if( stars >= 1.0 && stars <= 5.0) {
             rating.add(stars);
-            System.out.println("Your rating was added!");
             return true;
         } else {
             System.out.println("Invalid rating!");
@@ -116,26 +115,31 @@ public class Game
         }
     }
     
+    public boolean isPlaying() {
+        return playing;
+    }
+    
     /**
      * Starts the game session.
      * 
      * @param hours the hour the session started (0-23)
      * @param minutes the minute the session started (0-59)
      */
-    public void startGame(int hours, int minutes) { //24 hour clock
+    public boolean startGame(int hours, int minutes) { //24 hour clock
         if(playing) {
             System.out.println("You cannot start a game that is already running!");
-            return;
+            return false;
         }
         if(!isValidTime(hours, minutes)) {
             System.out.print("Inputed time is invalid. Please put a valid time!");
-            return;
+            return false;
         }
         
         playing = true;
         gameStart = (hours * 60) + minutes;
         playtime = 0;
         System.out.println(name + " is now running...");
+        return true;
     }
     
     /**
@@ -144,14 +148,14 @@ public class Game
      * @param hours the hour the session ended (0-23)
      * @param minutes the minute the session ended (0-59)
      */
-    public void endGame(int hours, int minutes) { //24 hour clock
+    public boolean endGame(int hours, int minutes) { //24 hour clock
         if(!playing) {
             System.out.println("You cannot end a game that is not running!");
-            return;
+            return false;
         }
         if(!isValidTime(hours, minutes)) {
             System.out.print("Inputed time is invalid. Please put a valid time!");
-            return;
+            return false;
         }
         
         playing = false;
@@ -162,6 +166,7 @@ public class Game
             playtime += (24 * 60);
         }
         printGameLog();
+        return true;
     }
     
     /**
