@@ -61,6 +61,6 @@ public class Online extends Game
      */
     @Override
     protected void printGameLog() {
-        System.out.println("This match was played in " + region + " servers and lasted " + playtime + " minutes.");
+        System.out.println("This match was played in " + region + " servers and lasted " + getPlaytime() + " minutes.");
     }
 }

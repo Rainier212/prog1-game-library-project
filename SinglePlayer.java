@@ -61,6 +61,6 @@ public class SinglePlayer extends Game
      */
     @Override
     protected void printGameLog() {
-        System.out.println("You managed to survive " + difficulty + " mode for " + playtime + " minutes this session.");
+        System.out.println("You managed to survive " + difficulty + " mode for " + getPlaytime() + " minutes this session.");
     }
 }

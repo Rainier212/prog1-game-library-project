@@ -52,6 +52,6 @@ public class MultiPlayer extends Game
      */
     @Override
     protected void printGameLog() {
-        System.out.println("You played with " + minimumPlayers + " other players for " + playtime + " minutes this session.");
+        System.out.println("You played with " + minimumPlayers + " other players for " + getPlaytime() + " minutes this session.");
     }
 }

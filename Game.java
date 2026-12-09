@@ -18,7 +18,7 @@ public class Game
     private ArrayList<Double> rating;
     private double stars;
     private int gameStart;
-    protected int playtime;
+    private int playtime;
     private boolean playing;
     
     /**
@@ -169,6 +169,15 @@ public class Game
      */
     protected void printGameLog() {
         System.out.println("You played " + playtime + " minutes this session");
+    }
+    
+    /**
+     * Returns the playtime of a session.
+     * 
+     * @return the playtime of a session
+     */
+    protected int getPlaytime() {
+        return playtime;
     }
     
     /**
