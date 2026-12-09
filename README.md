@@ -13,6 +13,28 @@ The application allows users to add games to their own libraries and keep everyt
 - Find games in the library by its genre, platform or age rating
 - Start and end a game session to print a game session log
 
+## How to Run in BlueJ
+Open the project folder in BlueJ, then right click the **"Menu"** class and left click **"void main(String[] args)"**
+
+## How to use the application
+#### Enter the number of an available option to perform a function.
+
+
+Option | function
+- 1 | Print library details
+- 2 | Lists all games in the library
+- 3 | Lists games by genre, platform, age ratings
+- 4 | Lists games in the library from highest to lowest average rating
+- 5 | Prints the game details of the specified game
+- 6 | Rates a game from 1 to 5 stars
+- 7 | Starts a game session
+- 8 | Ends a game session 
+- 9 | Adds your own game 
+- 0 | Exits the program
+
+Available values: genres `RPG, HORROR, STORY, ACTION`, platforms `CONSOLE, PC, MOBILE`, age ratings `EVERYONE, TEEN, MATURE`. Game names are __not__ case-sensitive!!!
+
+`Note: The application comes with sample games already added in the library. `
 
 ## UML Design
 ![Game Library UML class diagram](https://github.com/Rainier212/prog1-game-library-project/blob/0ff0ddf3fbf809ea59f88bf29629597e1776ce4d/UML%20DESIGN%20FINAL.drawio.png)
