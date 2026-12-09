@@ -73,11 +73,13 @@ public class Game
      * 
      * @param stars the rating given to the game
      */
-    public void rateGame(double stars) {
-        if( stars < 0 || stars > 5) {
-            System.out.println("invalid rating");
-        } else {
+    public boolean rateGame(double stars) {
+        if( stars >= 1.0 && stars <= 5.0) {
             rating.add(stars);
+            return true;
+        } else {
+            System.out.println("invalid rating");
+            return false;
         }
     }
     
