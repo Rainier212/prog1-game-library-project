@@ -178,7 +178,7 @@ public class Menu
     private static void playAGameSession(Library lib) {
         Game game = selectAGame(lib);
         if(game != null) {
-            if(game.isPlaying()) {
+            if(game.isPlaying() == true) {
                 System.out.println("You cannot start a game that is already running!");
                 return;
             }
@@ -198,7 +198,7 @@ public class Menu
     private static void endAGameSession(Library lib) {
         Game game = selectAGame(lib);
         if(game != null) {
-            if(!game.isPlaying()) {
+            if(game.isPlaying() == false) {
                 System.out.println("You cannot end a game that is not running!");
                 return;
             }
