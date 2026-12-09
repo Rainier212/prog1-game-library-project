@@ -39,6 +39,9 @@ public class Menu
                 case 5: 
                     gameDetails(lib);
                     break;
+                case 6:
+                    rateAGame(lib);
+                    break;
                 case 9:
                     addNewGame(lib);
                     break;
@@ -149,6 +152,19 @@ public class Menu
         Game game = selectAGame(lib);
         if(game != null) {
             game.printDescription();
+        }
+    }
+    
+    private static void rateAGame(Library lib) {
+        Game game = selectAGame(lib);
+        if(game != null) {
+            while(true) {
+                System.out.print("Enter your rating (1 to 5): ");
+                double stars = scanner.nextDouble();
+                if(game.rateGame(stars) == true) {
+                    break;
+                }
+            }
         }
     }
     

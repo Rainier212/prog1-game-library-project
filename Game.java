@@ -75,9 +75,10 @@ public class Game
     public boolean rateGame(double stars) {
         if( stars >= 1.0 && stars <= 5.0) {
             rating.add(stars);
+            System.out.println("Your rating was added!");
             return true;
         } else {
-            System.out.println("invalid rating");
+            System.out.println("Invalid rating!");
             return false;
         }
     }
