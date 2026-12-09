@@ -24,9 +24,16 @@ public class Menu
         
         while(running) {
             showMenu();
-            System.out.print("Enter your input: ");
-            int input = scanner.nextInt();
-            
+            int input;
+            while(true) {
+                System.out.print("Enter your input (0 to 9): ");
+                input = scanner.nextInt();
+                
+                if(input >= 0 && input <=9) {
+                    break;
+                }
+                System.out.println("Invalid input!");
+            }
             switch(input) {
                 case 1:
                     lib.printLibraryDetails();
